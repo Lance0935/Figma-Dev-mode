@@ -1,0 +1,369 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.container {
+  width: 390px;
+  height: 844px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+}
+
+.titles-child {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  background-color: #f4f9ff;
+}
+.title {
+  position: relative;
+}
+.text {
+  position: relative;
+  font-size: 16px;
+  color: #000;
+}
+.title-parent {
+  position: absolute;
+  top: calc(50% - 16px);
+  left: calc(50% - 180px);
+  box-shadow: 0px 3px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  background-color: #ece8f3;
+  width: 360px;
+  height: 32px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 70px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+.titles {
+  width: 390px;
+  position: relative;
+  background-color: #ece8f3;
+  height: 48px;
+  text-align: center;
+  font-size: 24px;
+}
+.card-service-child {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 10px;
+  background-color: #ece8f3;
+}
+.img-icon {
+  align-self: stretch;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  height: 200px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.information {
+  width: 164px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.button-sec-ace-child {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 10px;
+  background-color: #dec8ff;
+}
+.button {
+  position: absolute;
+  height: 50%;
+  width: 72.81%;
+  top: 25%;
+  left: 13.51%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.button-sec-ace {
+  width: 128px;
+  position: relative;
+  height: 40px;
+  text-align: center;
+  font-size: 16px;
+}
+.basic-description {
+  width: 328px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 36px;
+}
+.img-parent {
+  position: absolute;
+  top: calc(50% - 131px);
+  left: calc(50% - 164px);
+  width: 328px;
+  height: 263px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.card-service {
+  align-self: stretch;
+  position: relative;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  height: 300px;
+}
+.card-service1 {
+  align-self: stretch;
+  position: relative;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  background-color: #ece8f3;
+  height: 300px;
+}
+.titles-parent {
+  width: 356px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+.content {
+  position: absolute;
+  top: 100px;
+  left: calc(50% - 195px);
+  background-color: #f4f9ff;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0px 17px;
+}
+.icon-secondary-child {
+  position: absolute;
+  width: 100%;
+  top: 0px;
+  right: 0%;
+  left: 0%;
+  border-radius: 10px;
+  background-color: #dec8ff;
+  height: 32px;
+}
+.vector-icon {
+  position: absolute;
+  top: calc(50% - 9px);
+  left: calc(50% - 10px);
+  width: 21px;
+  height: 18px;
+}
+.icon-secondary {
+  width: 32px;
+  position: relative;
+  height: 32px;
+}
+.icon-blue-child {
+  position: absolute;
+  width: 100%;
+  top: 0px;
+  right: 0%;
+  left: 0%;
+  border-radius: 10px;
+  background-color: #0d4e6e;
+  height: 32px;
+}
+.vector-icon1 {
+  position: absolute;
+  top: calc(50% - 10px);
+  left: calc(50% - 11px);
+  width: 22px;
+  height: 20px;
+}
+.subtract-icon {
+  position: absolute;
+  top: calc(50% - 11px);
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 22px;
+}
+.icon-secondary-parent {
+  position: absolute;
+  height: 77.08%;
+  width: 57.44%;
+  top: 12.5%;
+  right: 21.28%;
+  bottom: 10.42%;
+  left: 21.28%;
+  border-radius: 10px;
+  background-color: #ece8f3;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 4px;
+  box-sizing: border-box;
+  gap: 52px;
+}
+.header-home {
+  position: absolute;
+  top: 52px;
+  left: 0px;
+  width: 390px;
+  height: 48px;
+}
+
+
+.search-bar-child {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #ece8f3;
+}
+
+.what-do-you {
+  position: relative;
+  color: #666;
+}
+
+.icon-secondary-item {
+  position: absolute;
+  width: 100%;
+  top: 0px;
+  right: 0%;
+  left: 0%;
+  border-radius: 10px;
+  background-color: #ddd;
+  height: 32px;
+}
+.vector-icon2 {
+  position: absolute;
+  height: 62.5%;
+  width: 62.5%;
+  top: 18.75%;
+  right: 18.75%;
+  bottom: 18.75%;
+  left: 18.75%;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+}
+.what-do-you-want-to-learn-parent {
+  position: absolute;
+  top: calc(50% - 16px);
+  left: calc(50% - 180px);
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 360px;
+  height: 32px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 70px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+.search-bar {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background-color: #ece8f3;
+  width: 390px;
+  height: 52px;
+  text-align: center;
+  font-size: 16px;
+}
+.subtract-icon1 {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 20px;
+  height: 20px;
+}
+.icon-blue3 {
+  width: 32px;
+  position: relative;
+  height: 32px;
+  cursor: pointer;
+}
+.vector-icon4 {
+  position: absolute;
+  top: calc(50% - 11px);
+  left: calc(50% - 10px);
+  width: 21px;
+  height: 22px;
+}
+.icon-blue-parent {
+  position: absolute;
+  height: 77.08%;
+  width: 85.64%;
+  top: 12.5%;
+  right: 7.18%;
+  bottom: 10.42%;
+  left: 7.18%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 51px;
+}
+.footer {
+  position: absolute;
+  top: 796px;
+  left: 0px;
+  width: 390px;
+  height: 48px;
+}
+.home-services {
+  width: 100%;
+  position: relative;
+  background-color: #f4f9ff;
+  height: 844px;
+  overflow: hidden;
+  text-align: left;
+  font-size: 12px;
+  color: #0d4e6e;
+  font-family: Roboto;
+}
